@@ -1,4 +1,4 @@
-# 🌟 Muzamil's Personal Portfolio
+# 🌟 Fael0x Personal Portfolio
 
 Modern, futuristic portfolio website with dark mode, neon gradients, and glassmorphism effects.
 
@@ -17,10 +17,10 @@ Modern, futuristic portfolio website with dark mode, neon gradients, and glassmo
 - Lucide Icons
 
 ## 📱 Contact
-- **WhatsApp**: [+91 9103594759](https://wa.me/919103594759)
-- **GitHub**: [@muzamilmeerdev](https://github.com/muzamilmeerdev)
-- **Email**: muzamilmeer598@gmail.com
-- **Instagram**: [@muzamil_mir___](https://instagram.com/muzamil_mir___)
+- **WhatsApp**: [++880 19522-93328] (https://wa.me/919103594759)
+- **GitHub**: [@faelx-dev](https://github.com/faelx-dev)
+- **Email**: fael0xofficial@gmail.com
+- **Discord**: [@faelx.exe]
 
 ## 💻 Local Development
 
